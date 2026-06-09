@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании — Башнефть</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* --- БАЗОВЫЕ СТИЛИ --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #fff;
+            color: #000;
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* --- ЦВЕТА --- */
+        :root {
+            --bash-green: #c4f043;
+            --bash-green-dark: #9adb32;
+            --bash-magenta: #d81e7b;
+            --grey-btn: #dcdcdc;
+        }
+
+        /* --- HEADER --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo-text {
+            font-size: 42px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #2c2c2c;
+            text-transform: uppercase;
+        }
+
+        .nav-links { display: flex; gap: 30px; }
+        .nav-btn {
+            background-color: var(--grey-btn);
+            padding: 8px 24px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #333;
+            border: 1px solid #bebebe;
+            transition: 0.2s;
+            cursor: pointer;
+        }
+        .nav-btn:hover { background-color: #ccc; }
+        .nav-btn.active { background-color: #b0b0b0; }
+        .search-icon { font-size: 24px; cursor: pointer; margin-left: 20px; }
+
+        /* --- СТРАНИЦА О КОМПАНИИ --- */
+        .page-about {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 60px;
+        }
+
+        .page-about h1 {
+            font-size: 52px;
+            font-weight: 900;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .about-content-wrapper {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .profile-card-big {
+            flex: 0 0 280px;
+            background: #fff;
+            border: 2px dashed #6ba4d6;
+            padding: 12px;
+            border-radius: 25px;
+            text-align: center;
+            height: fit-content;
+        }
+
+        .profile-card-big img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            display: block;
+        }
+
+        .about-text-block {
+            flex: 1;
+        }
+
+        .about-text-block h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .about-quote {
+            font-size: 20px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .about-full-desc {
+            font-size: 16px;
+            text-align: justify;
+            margin-top: 20px;
+            border-top: 2px solid #f0f0f0;
+            padding-top: 25px;
+        }
+
+        .about-full-desc p {
+            margin-bottom: 15px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 30px;
+            background-color: #000;
+            color: #fff;
+            border-radius: 30px;
+            font-weight: 500;
+        }
+        .back-link:hover { background-color: #333; }
+
+        /* --- FOOTER --- */
+        footer { margin-top: 60px; }
+        .footer-content {
+            background-color: var(--bash-green);
+            padding: 40px 60px;
+            color: #000;
+            position: relative;
+            overflow: hidden;
+        }
+        .footer-text {
+            font-size: 12px;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-weight: 500;
+            position: relative;
+            z-index: 2;
+        }
+        .footer-big-logo {
+            position: absolute;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 200px;
+            font-weight: 900;
+            color: rgba(0,0,0,0.05);
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            white-space: nowrap;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @media (max-width: 900px) {
+            header { flex-direction: column; gap: 20px; padding: 20px; }
+            .nav-links { flex-wrap: wrap; justify-content: center; }
+            .about-content-wrapper { flex-direction: column; align-items: center; }
+            .page-about { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo-text">БАШНЕФТЬ</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-btn">Главная</a></li>
+                <li><a href="#" class="nav-btn active">О компании</a></li>
+                <li><a href="finance.html" class="nav-btn">Финансы</a></li>
+            </ul>
+        </nav>
+        <div class="search-icon">🔍</div>
+    </header>
+
+    <!-- СТРАНИЦА О КОМПАНИИ -->
+    <section class="page-about">
+        <h1>О Компании</h1>
+
+        <div class="about-content-wrapper">
+            <!-- Фото Джейсона Стэтхема с рамкой -->
+            <div class="profile-card-big">
+                <img src="гендиректор.jpg" alt="Генеральный директор">
+            </div>
+
+            <div class="about-text-block">
+                <h2>Генеральный директор — Стетхем С.Л.</h2>
+                
+                <div class="about-quote">
+                    <p>Башнефть — не качаем, а управляем.</p>
+                    <p>Гендир: Умер А.Л.</p>
+                    <p>Вся власть — Собакам.</p>
+                    <p>Остальные вопросы — к тем, кто в поле.</p>
+                </div>
+
+                <div class="about-full-desc">
+                    <p><strong>Ключевые активы АНК «Башнефть», включая нефтеперерабатывающий и нефтехимический комплекс, расположены в Республике Башкортостан.</strong></p>
+                    
+                    <p>ПАО АНК «Башнефть» ведет разведку и добычу нефти на территории Республики Башкортостан, Ханты-Мансийского автономного округа, Ненецкого автономного округа, Оренбургской области и Республики Татарстан, также ведет геологоразведку в Ираке и Мьянме.</p>
+
+                    <p>Нефтеперерабатывающий комплекс ПАО АНК «Башнефть» включает три производственные площадки — «Башнефть-УНПЗ», «Башнефть-Новойл» и «Башнефть-Уфанефтехим» — совокупной мощностью 23,5 млн тонн в год. В состав нефтехимического комплекса входят ПАО «Уфаоргсинтез» и газоперерабатывающее предприятие ООО «Шкаповское ГПП».</p>
+                </div>
+
+                <a href="index.html" class="back-link">← Вернуться на главную</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-text">
+                <p>© ПАО «АНК «Башнефть», 2026. Все права защищены. Полное или частичное копирование материалов сайта без письменного согласия правообладателя запрещено. Нефтяные месторождения, недра и результаты интеллектуальной деятельности являются собственностью Российской Федерации и Республики Башкортостан. Любое использование товарных знаков и фирменной символики возможно только при наличии договора с правообладателем.</p>
+            </div>
+            <div class="footer-big-logo">БАШНЕФТЬ</div>
+        </div>
+    </footer>
+
+</body>
+</html>
